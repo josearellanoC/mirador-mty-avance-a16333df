@@ -27,11 +27,11 @@
    "Cimentación": 30
   },
   "Lote 40": {
-   "Excavaciones para cimentación": 10,
-   "Cimentación": 10
+   "Excavaciones para cimentación": 70,
+   "Cimentación": 20
   },
   "Lote 43": {
-   "Excavaciones para cimentación": 10,
+   "Excavaciones para cimentación": 0,
    "Cimentación": 0
   }
  },
@@ -320,6 +320,21 @@
   ],
   "Lote 40": [
    [
+    "1PwYymx6RSsnT3dMfFSF--JZgdK4Ws0W1",
+    "Colocación de columnas y cimbrado, ejes 1-5, G-H",
+    "01/12/2026"
+   ],
+   [
+    "1Jyc4gW4aoNNc-t-Qpk_XtNvStwwJJnxy",
+    "Excavación, eje D-A, a mitad",
+    "01/12/2026"
+   ],
+   [
+    "141h0MajmvjNqAexQJ7sEoGHE52_3sINr",
+    "Nivelación y demolición de plantilla existente, eje 1, D-B",
+    "01/12/2026"
+   ],
+   [
     "1icDBtVZn20YAQhRcjQwj0oTj9fNCvX2U",
     "Habilitado de acero, ejes G-E, 1-5",
     "30/11/2026"
@@ -516,6 +531,21 @@
    ]
   ],
   "Lote 43": [
+   [
+    "1I80ybXMbDlAHQr1ohiH5EURINQNWz4zk",
+    "Retiro de material",
+    "01/12/2026"
+   ],
+   [
+    "1ytnU1-gpfomkpXc4oKtLdC1_YsuuDBq2",
+    "Corrido de niveles y escuadras para excavación",
+    "01/12/2026"
+   ],
+   [
+    "1HmATkN1L-xRQL2zMAqpUwjU2L96bX06X",
+    "Habilitado de acero",
+    "01/12/2026"
+   ],
    [
     "1ql6kibPN7IUyJru02WTWk_qQVKqgQd_Y",
     "Despeje y acomodo del área",
