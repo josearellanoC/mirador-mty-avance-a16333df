@@ -1,5 +1,5 @@
 {
- "corte": "01/12/2026",
+ "corte": "02/12/2026",
  "direccion": "Privada El Mirador, Dominio Cumbres, García, NL.",
  "hitos": [
   "Excavaciones para cimentación",
@@ -27,8 +27,8 @@
    "Cimentación": 30
   },
   "Lote 40": {
-   "Excavaciones para cimentación": 70,
-   "Cimentación": 20
+   "Excavaciones para cimentación": 90,
+   "Cimentación": 0
   },
   "Lote 43": {
    "Excavaciones para cimentación": 0,
@@ -37,6 +37,26 @@
  },
  "fotos": {
   "Lote 39": [
+   [
+    "1t50dBhimsz0iiy2YWD-r4wJ-NruRDlZr",
+    "Relleno de block, eje E-B, 2 hiladas",
+    "02/12/2026"
+   ],
+   [
+    "12JOTYbWyKzxhkPx-4XmB2VXMZ5uZu_dE",
+    "Pegado de block de enrace hasta nivel, 3 hiladas más (ejes D-A y D-B, 2 hiladas)",
+    "02/12/2026"
+   ],
+   [
+    "13yV5O92vN2YEMzuRNlgbPbwtkeiVwQaf",
+    "Pegado de block de enrace hasta nivel, 3 hiladas más (ejes D-A y D-B, 2 hiladas)",
+    "02/12/2026"
+   ],
+   [
+    "1kH3KmCpB3uYWJ9jYTpvcfqjzoT7t3fXa",
+    "Relleno para patio a mitad de nivel, ejes 1-5, G-H",
+    "02/12/2026"
+   ],
    [
     "1lJOciFlMda0Ql40EEE1FNRzY3tDmPj9Y",
     "Pegado de block de enrace, 2 hiladas (ejes D-A, 1-2)",
@@ -320,6 +340,21 @@
   ],
   "Lote 40": [
    [
+    "15uZSx4dQtbQmZnZlYwajN7HOf-FFvahf",
+    "Cimbrado y colocación de columnas, zapatas eje E, 1-5",
+    "02/12/2026"
+   ],
+   [
+    "1zrNld5FxmbljSec87Iz0vxuPyG9zjc7N",
+    "Colocación de plantilla, ejes D-B, 1-3 y eje 5",
+    "02/12/2026"
+   ],
+   [
+    "19G7vVRE68yMtjKU8AOLBheGTJuq7Xu-R",
+    "Colocación de plantilla, ejes D-B, 1-3 y eje 5",
+    "02/12/2026"
+   ],
+   [
     "1PwYymx6RSsnT3dMfFSF--JZgdK4Ws0W1",
     "Colocación de columnas y cimbrado, ejes 1-5, G-H",
     "01/12/2026"
@@ -531,6 +566,16 @@
    ]
   ],
   "Lote 43": [
+   [
+    "1BRYbaOYrV5WGKxlHCaFJkTntKKQjaC5p",
+    "Avance de excavación, eje 1-5",
+    "02/12/2026"
+   ],
+   [
+    "15_N7EE8UEbEHku6uqZRIYIGUFze-VdE9",
+    "Habilitado de acero",
+    "02/12/2026"
+   ],
    [
     "1I80ybXMbDlAHQr1ohiH5EURINQNWz4zk",
     "Retiro de material",
