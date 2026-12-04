@@ -1,5 +1,5 @@
 {
- "corte": "02/12/2026",
+ "corte": "04/12/2026",
  "direccion": "Privada El Mirador, Dominio Cumbres, García, NL.",
  "hitos": [
   "Excavaciones para cimentación",
@@ -24,7 +24,7 @@
   "Lote 29": null,
   "Lote 39": {
    "Excavaciones para cimentación": 100,
-   "Cimentación": 30
+   "Cimentación": 40
   },
   "Lote 40": {
    "Excavaciones para cimentación": 90,
@@ -37,6 +37,21 @@
  },
  "fotos": {
   "Lote 39": [
+   [
+    "1eXmc_TKEdo_5Pa4T6yzCBXhelbbnssvg",
+    "Relleno de block, 2 hiladas, ejes E-A, 1-5",
+    "04/12/2026"
+   ],
+   [
+    "12xBesJZ7Tnwp9eRBVVuCDCUkWYXdLLrB",
+    "Enrace a 3 hiladas, eje A-B",
+    "04/12/2026"
+   ],
+   [
+    "1cTizWifqOSL6ioY72mBtX2hWo2ztPQSN",
+    "Relleno de NTN, mitad de arriba, eje G 1-5",
+    "04/12/2026"
+   ],
    [
     "1t50dBhimsz0iiy2YWD-r4wJ-NruRDlZr",
     "Relleno de block, eje E-B, 2 hiladas",
