@@ -31,7 +31,7 @@
    "Cimentación": 10
   },
   "Lote 43": {
-   "Excavaciones para cimentación": 0,
+   "Excavaciones para cimentación": 20,
    "Cimentación": 0
   }
  },
@@ -596,6 +596,16 @@
    ]
   ],
   "Lote 43": [
+   [
+    "1NJoFzukop53QwuGnDgDTdLRLTu-i5ksh",
+    "Excavación hasta 40 cm, ejes 1-5, A-G",
+    "04/12/2026"
+   ],
+   [
+    "1oQeHHmDg_HsFdjywSky9_Yh2etZPu4DS",
+    "Habilitado de castillos",
+    "04/12/2026"
+   ],
    [
     "1BRYbaOYrV5WGKxlHCaFJkTntKKQjaC5p",
     "Avance de excavación, eje 1-5",
