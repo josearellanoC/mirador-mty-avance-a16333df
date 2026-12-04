@@ -27,8 +27,8 @@
    "Cimentación": 40
   },
   "Lote 40": {
-   "Excavaciones para cimentación": 90,
-   "Cimentación": 0
+   "Excavaciones para cimentación": 100,
+   "Cimentación": 10
   },
   "Lote 43": {
    "Excavaciones para cimentación": 0,
@@ -354,6 +354,21 @@
    ]
   ],
   "Lote 40": [
+   [
+    "1UgVXRU-CJDszRoRw5LC8k2LmlWRfOyh4",
+    "Cimbrado y habilitado de acero, ejes E-5 y D-E, 2",
+    "04/12/2026"
+   ],
+   [
+    "19dHReUw17IPiHVPZlzk4I0YfSn3RcEzG",
+    "Excavación y plantilla, modificaciones eje 2, G-E",
+    "04/12/2026"
+   ],
+   [
+    "1UaFjJmWVymGFoYCjghuxtciasAMcDeuW",
+    "Nivelación, ejes B-A, 1-2",
+    "04/12/2026"
+   ],
    [
     "15uZSx4dQtbQmZnZlYwajN7HOf-FFvahf",
     "Cimbrado y colocación de columnas, zapatas eje E, 1-5",
