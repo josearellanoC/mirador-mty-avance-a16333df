@@ -31,7 +31,7 @@
    "Cimentación": 20
   },
   "Lote 43": {
-   "Excavaciones para cimentación": 20,
+   "Excavaciones para cimentación": 10,
    "Cimentación": 0
   }
  },
@@ -636,6 +636,11 @@
    ]
   ],
   "Lote 43": [
+   [
+    "1LKpcNNnLGR7gUeD8RoMJCsnZEZMUZpM4",
+    "Retiro de escombro producto de excavación, ejes 1-5, H-E",
+    "05/12/2026"
+   ],
    [
     "1NJoFzukop53QwuGnDgDTdLRLTu-i5ksh",
     "Excavación hasta 40 cm, ejes 1-5, A-G",
