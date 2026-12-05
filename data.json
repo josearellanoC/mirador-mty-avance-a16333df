@@ -24,7 +24,7 @@
   "Lote 29": null,
   "Lote 39": {
    "Excavaciones para cimentación": 100,
-   "Cimentación": 40
+   "Cimentación": 50
   },
   "Lote 40": {
    "Excavaciones para cimentación": 100,
@@ -37,6 +37,21 @@
  },
  "fotos": {
   "Lote 39": [
+   [
+    "1gAlZHCC_IB6rlbo6y8gTzv0UIfLjiCxZ",
+    "Habilitado y cimbrado de cerramiento intermedio, ejes G-D, 1-5",
+    "05/12/2026"
+   ],
+   [
+    "1Zr2Yi9MY9om9KdTkuUGRQ70I2F6MhCnB",
+    "Relleno y compactación hasta NTN, ejes H-G, 1-5",
+    "05/12/2026"
+   ],
+   [
+    "1RhSvJSzQKdwPWT__nlD0v3C_kbTGGG0M",
+    "Abertura para castillo, modificación eje G",
+    "05/12/2026"
+   ],
    [
     "1eXmc_TKEdo_5Pa4T6yzCBXhelbbnssvg",
     "Relleno de block, 2 hiladas, ejes E-A, 1-5",
