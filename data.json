@@ -1,5 +1,5 @@
 {
- "corte": "05/12/2026",
+ "corte": "07/12/2026",
  "direccion": "Privada El Mirador, Dominio Cumbres, García, NL.",
  "hitos": [
   "Excavaciones para cimentación",
@@ -31,12 +31,22 @@
    "Cimentación": 20
   },
   "Lote 43": {
-   "Excavaciones para cimentación": 10,
+   "Excavaciones para cimentación": 20,
    "Cimentación": 0
   }
  },
  "fotos": {
   "Lote 39": [
+   [
+    "1vk1lwiQpfq5A8bI9tsjvr4SCBW47iOg2",
+    "Colado de cadena intermedia de cimentación y cimbrado, ejes G-E, 1-5",
+    "07/12/2026"
+   ],
+   [
+    "1CpKfh5yuMlPYmtjsYsrRAcJhLItR3Ky5",
+    "Relleno hasta mitad de NTN, ejes G-E, 1-5",
+    "07/12/2026"
+   ],
    [
     "1gAlZHCC_IB6rlbo6y8gTzv0UIfLjiCxZ",
     "Habilitado y cimbrado de cerramiento intermedio, ejes G-D, 1-5",
@@ -370,6 +380,11 @@
   ],
   "Lote 40": [
    [
+    "1_xjTIjsjlWrvmp4WfkYQoQtdgZPfeWHQ",
+    "Habilitado de acero de zapata, ejes D-B, 1-5",
+    "07/12/2026"
+   ],
+   [
     "1yd5QqDt5-zJRRuoWhjwC3NG4WhL3UlzJ",
     "Finalización de excavación y plantilla, ejes B-A, 1-2",
     "05/12/2026"
@@ -636,6 +651,21 @@
    ]
   ],
   "Lote 43": [
+   [
+    "1FYJyFwA0ZnkzVo1jBZFUV04iDB9Y70w5",
+    "Excavación y perfilado hasta 1.2 m, ejes 1-5, G-H",
+    "07/12/2026"
+   ],
+   [
+    "1FKP_TXHtfkh9iC5fShCqyvVXCFmYvGzL",
+    "Habilitado de castillos y cadena de desplante",
+    "07/12/2026"
+   ],
+   [
+    "1YzLLCbg4tLoWER4sLThCScMgX-sh47E9",
+    "Habilitado de castillos y cadena de desplante",
+    "07/12/2026"
+   ],
    [
     "1LKpcNNnLGR7gUeD8RoMJCsnZEZMUZpM4",
     "Retiro de escombro producto de excavación, ejes 1-5, H-E",
