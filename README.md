@@ -14,6 +14,12 @@ Archivos: `index.html` (generado), `img/` (logo, `t_<id>.jpg` 400 px, `f_<id>.jp
 3. `python3 build.py` (solo procesa fotos nuevas).
 4. Publicar (ver abajo).
 
+## Límite de fotos por lote
+El sitio del cliente muestra solo las **24 fotos más recientes de cada lote** (constante `MAX_FOTOS_POR_LOTE = 24` en `build.py`).
+Se ordenan por fecha `dd/mm/aaaa` (más reciente primero) y, a igual fecha, se respeta el orden de `data.json`.
+`data.json` conserva todas las fotos como historial y las imágenes de `img/` no se borran; solo se dejan de mostrar
+(la galería y el visor en grande/deslizado usan únicamente las fotos visibles). Para cambiar el límite, edita la constante y corre `python3 build.py`.
+
 ## Publicar
 Pendiente: el box no tiene ningún host autenticado (`gh` sin login; el conector GitHub no puede crear repos ni subir archivos).
 Con `gh auth login` hecho por Jose, una vez:
