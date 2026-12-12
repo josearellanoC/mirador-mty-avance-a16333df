@@ -1,5 +1,5 @@
 {
- "corte": "10/12/2026",
+ "corte": "12/12/2026",
  "direccion": "Privada El Mirador, Dominio Cumbres, García, NL.",
  "hitos": [
   "Excavaciones para cimentación",
@@ -28,7 +28,7 @@
   },
   "Lote 40": {
    "Excavaciones para cimentación": 100,
-   "Cimentación": 0
+   "Cimentación": 10
   },
   "Lote 43": {
    "Excavaciones para cimentación": 50,
@@ -37,6 +37,26 @@
  },
  "fotos": {
   "Lote 39": [
+   [
+    "1uU6leWQUVmcNF1kaX7yg7id3W9eT6gbh",
+    "Relleno de block eje 1,5 g,h",
+    "12/12/2026"
+   ],
+   [
+    "1WlSV8Y0r1pLw83XEGiw-0E3-mQmf24-t",
+    "Avance de obra",
+    "12/12/2026"
+   ],
+   [
+    "1wG88Iwzs5Syba-77REM0dmZshKyzNs7r",
+    "Colado de block 4 hiladas eje g 1,5",
+    "11/12/2026"
+   ],
+   [
+    "1rBDom2dPl0bUX5gVmuCTsCsg1zYxRm9L",
+    "Pegado de block 4 hiladas eje e 1,4",
+    "11/12/2026"
+   ],
    [
     "1HtWLroSuQU_zdNqku1iOL_BXNaAkS7eL",
     "Pegado de block 4 hiladas eje 1, g,h y g,1,5 hiladas 4",
@@ -429,6 +449,26 @@
    ]
   ],
   "Lote 40": [
+   [
+    "1RwdZajW0Rzju6iGPkQ4M-JurMqgvHzFZ",
+    "Habilitado de acero eje 5 a,b",
+    "12/12/2026"
+   ],
+   [
+    "1az57LODzAAdozW1bCQAL1jKOXxFl75WC",
+    "Cimbrado de eje b,a 1,2",
+    "12/12/2026"
+   ],
+   [
+    "1LRg8zKzu2jSPtLKTlt52aZgz6hBPZL9o",
+    "Cimbrado eje b 1,5",
+    "11/12/2026"
+   ],
+   [
+    "1bk0UaM4BJArab-HGMG16WHRQj_VSgble",
+    "Habilitado de castillos eje b,a",
+    "11/12/2026"
+   ],
    [
     "118NoralthWPrYY10iT1Q4_qhkTqlaTNn",
     "Habilitado de acero eje a,b 1,2",
