@@ -1,5 +1,5 @@
 {
- "corte": "12/12/2026",
+ "corte": "14/12/2026",
  "direccion": "Privada El Mirador, Dominio Cumbres, García, NL.",
  "hitos": [
   "Excavaciones para cimentación",
@@ -24,19 +24,34 @@
   "Lote 29": null,
   "Lote 39": {
    "Excavaciones para cimentación": 100,
-   "Cimentación": 60
+   "Cimentación": 80
   },
   "Lote 40": {
    "Excavaciones para cimentación": 100,
-   "Cimentación": 10
+   "Cimentación": 50
   },
   "Lote 43": {
    "Excavaciones para cimentación": 50,
-   "Cimentación": 0
+   "Cimentación": 20
   }
  },
  "fotos": {
   "Lote 39": [
+   [
+    "1IUNjTSiKBMVTPt1JyrAB_Cu3BtNuDu2b",
+    "Rellenos",
+    "14/12/2026"
+   ],
+   [
+    "1lGwbdBgPc76YyAkfi4ZDlGfwRfMjDHbA",
+    "Rellenos",
+    "14/12/2026"
+   ],
+   [
+    "1hOldwbyMRFQN3liDMojDsv_Xar2VBuKC",
+    "Rellenos",
+    "14/12/2026"
+   ],
    [
     "1uU6leWQUVmcNF1kaX7yg7id3W9eT6gbh",
     "Relleno de block eje 1,5 g,h",
@@ -450,6 +465,56 @@
   ],
   "Lote 40": [
    [
+    "1Bc2l96vnxIBS2qC49Sx-2SfyWU2nmaUX",
+    "Colado de zapatas corridas y contra cimientos",
+    "14/12/2026"
+   ],
+   [
+    "12yZ8cJwIZvDjvj3FeRZCB-RsMIBi1W4-",
+    "Colado de zapatas corridas y contra cimientos",
+    "14/12/2026"
+   ],
+   [
+    "1OSu7nkwiUFrzmYp7Itij4yM29PIGLsum",
+    "Colado de zapatas corridas y contra cimientos",
+    "14/12/2026"
+   ],
+   [
+    "1g28xLRgQO4V9APTR6sHegQI3PUFfODr4",
+    "Colado de zapatas corridas y contra cimientos",
+    "14/12/2026"
+   ],
+   [
+    "1aXW_ixWlsIMYBLwqp04nPWpwSRcSkClT",
+    "Colado de zapatas corridas y contra cimientos",
+    "14/12/2026"
+   ],
+   [
+    "1GujFfWXboUx1_frCCbNtGw402tRDgjKy",
+    "Colado de zapatas corridas y contra cimientos",
+    "14/12/2026"
+   ],
+   [
+    "1ziu7JPGKjoNLowCVBhQiAq4toisp6USb",
+    "Colado de zapatas corridas y contra cimientos",
+    "14/12/2026"
+   ],
+   [
+    "1xn468PzosdCg4ynZ1Sa5u0taa5vXrFo2",
+    "Colado de zapatas corridas y contra cimientos",
+    "14/12/2026"
+   ],
+   [
+    "13dEk20p__4b2UN2hbriaJOXqxCG9-b-l",
+    "Colado de zapatas corridas y contra cimientos",
+    "14/12/2026"
+   ],
+   [
+    "1y0a7Y95UyDpWr8SWaVXbhUwevBDA56vB",
+    "Colado de zapatas corridas y contra cimientos",
+    "14/12/2026"
+   ],
+   [
     "1RwdZajW0Rzju6iGPkQ4M-JurMqgvHzFZ",
     "Habilitado de acero eje 5 a,b",
     "12/12/2026"
@@ -771,6 +836,61 @@
    ]
   ],
   "Lote 43": [
+   [
+    "1Rf-Wpv-JTtRsgKsy-62IS4FDWDqkJSuo",
+    "Excavacion",
+    "14/12/2026"
+   ],
+   [
+    "1lBRkaLJTlix_4oXVrEIZuroIBez2I6Wf",
+    "Excavacion",
+    "14/12/2026"
+   ],
+   [
+    "1TfP_0pKwWUcL43Q8CQgPYl2d7fAyXV_q",
+    "Plantilla",
+    "14/12/2026"
+   ],
+   [
+    "1bY0VXtiLqSIihCmOlV5T2j_icaLboaFj",
+    "Plantilla",
+    "14/12/2026"
+   ],
+   [
+    "1pTntZvlrXf83QZzrAog-qQPvkkaqZiXu",
+    "Plantilla",
+    "14/12/2026"
+   ],
+   [
+    "1LTaEva72N-4qcJyQKaGOnkQeg2iACUuY",
+    "Plantilla",
+    "14/12/2026"
+   ],
+   [
+    "1YbcckJWZur6d6dSAYM3F3YO4p31tsmF8",
+    "Plantilla",
+    "14/12/2026"
+   ],
+   [
+    "1Xf3Q57mwl3LiclK43S44acia-wDLerat",
+    "Habilitado de acero",
+    "14/12/2026"
+   ],
+   [
+    "1BkHwBLq6TE_5P8nvntB-omoCS8YDpr4R",
+    "Habilitado de acero",
+    "14/12/2026"
+   ],
+   [
+    "1YbrSaHRD4VsMJL8Ryww3K4_wvq0and48",
+    "Colocación de cimbra para cimentación",
+    "14/12/2026"
+   ],
+   [
+    "1TjwRq27bQRgUa5tPBg4zFqjnV7oOFh05",
+    "Colocación de cimbra para cimentación",
+    "14/12/2026"
+   ],
    [
     "1Gw2GB8yUjakEqhPcsD1ptC6G2tVEVeM4",
     "Habilitado de acero eje g 1,5",
