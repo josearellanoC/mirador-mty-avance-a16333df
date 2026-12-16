@@ -1,5 +1,5 @@
 {
- "corte": "14/12/2026",
+ "corte": "15/12/2026",
  "direccion": "Privada El Mirador, Dominio Cumbres, García, NL.",
  "hitos": [
   "Excavaciones para cimentación",
@@ -24,19 +24,44 @@
   "Lote 29": null,
   "Lote 39": {
    "Excavaciones para cimentación": 100,
-   "Cimentación": 80
+   "Cimentación": 90
   },
   "Lote 40": {
    "Excavaciones para cimentación": 100,
    "Cimentación": 50
   },
   "Lote 43": {
-   "Excavaciones para cimentación": 50,
+   "Excavaciones para cimentación": 70,
    "Cimentación": 20
   }
  },
  "fotos": {
   "Lote 39": [
+   [
+    "136PGTIhBrEaXdT4JATELeW5FfwAVmcK7",
+    "Habilitado y colocación de acero en castillos y dalas, eje LP posterior y eje G",
+    "15/12/2026"
+   ],
+   [
+    "1xvt-sIbXcyciBozshSyWOVjyVjoYrmRa",
+    "Habilitado y colocación de acero en castillos y dalas, eje LP posterior y eje G",
+    "15/12/2026"
+   ],
+   [
+    "1reApdOa8Q6CQPRqG3jpWmnve_ebp6PGP",
+    "Habilitado y colocación de acero en castillos y dalas, eje LP posterior y eje G",
+    "15/12/2026"
+   ],
+   [
+    "1f13kLZm0nNsNN96xPWmTtf1uzz707aDP",
+    "Colocación de cimbra para dalas/castillos, eje LP posterior, eje 5",
+    "15/12/2026"
+   ],
+   [
+    "1H1DcsiyqGjV6jQa5vNWYSpNf_GmXjH9g",
+    "Colocación de cimbra para dalas/castillos, eje LP posterior, eje 5",
+    "15/12/2026"
+   ],
    [
     "1IUNjTSiKBMVTPt1JyrAB_Cu3BtNuDu2b",
     "Rellenos",
@@ -465,6 +490,26 @@
   ],
   "Lote 40": [
    [
+    "1xHoQrQ4NZqarz6m6cM6ay_Eb2HLBxwsl",
+    "Descimbrado de elementos (zapatas y contracimientos)",
+    "15/12/2026"
+   ],
+   [
+    "1mhCDd7zSMIM296a_v9jpXRvM6z99eb2Z",
+    "Descimbrado de elementos (zapatas y contracimientos)",
+    "15/12/2026"
+   ],
+   [
+    "109VzyPi9ybsok8n8-qSaSR55_F_fOUWd",
+    "Descimbrado de elementos (zapatas y contracimientos)",
+    "15/12/2026"
+   ],
+   [
+    "1rhKAre6gLbCC2Dd5EJ8P5aPTEarvgzUv",
+    "Descimbrado de elementos (zapatas y contracimientos)",
+    "15/12/2026"
+   ],
+   [
     "1Bc2l96vnxIBS2qC49Sx-2SfyWU2nmaUX",
     "Colado de zapatas corridas y contra cimientos",
     "14/12/2026"
@@ -836,6 +881,56 @@
    ]
   ],
   "Lote 43": [
+   [
+    "1EcDKn8DGI7c6-JcSdGC9sMtlkvWmGbLO",
+    "Excavación",
+    "15/12/2026"
+   ],
+   [
+    "1NtH3WYOFRjnVO_qRdb4uV7Lvh1UaE_J0",
+    "Excavación",
+    "15/12/2026"
+   ],
+   [
+    "11Wm73tuRtT-ZRmj3ZCvhlZvQ6RWQkIzk",
+    "Excavación",
+    "15/12/2026"
+   ],
+   [
+    "1uon-ilKeNAvt9K1SWY_pForV6KS_zm89",
+    "Excavación",
+    "15/12/2026"
+   ],
+   [
+    "1NDz-t9duiS8_xO-DEkRRqEdHBNuLaFSv",
+    "Habilitado de acero (colocación)",
+    "15/12/2026"
+   ],
+   [
+    "1bYavEEowtgQnudxMZZNoff1d96bLY4FA",
+    "Habilitado de acero (colocación)",
+    "15/12/2026"
+   ],
+   [
+    "1NzpnUba9Dc8ER1duS49dVPXvnvPlM62P",
+    "Habilitado de acero (colocación)",
+    "15/12/2026"
+   ],
+   [
+    "1CF7eHWj7VeSI_QwBCFW9rv4tzOcU0R7V",
+    "Habilitado de acero (colocación)",
+    "15/12/2026"
+   ],
+   [
+    "1hMJOGKfrb4B3Fve388W2Eq4pMR7PtGsB",
+    "Colocación de cimbra",
+    "15/12/2026"
+   ],
+   [
+    "19uYq947WTi4feS3Zvw8HTro4DzCQEF71",
+    "Colocación de cimbra",
+    "15/12/2026"
+   ],
    [
     "1Rf-Wpv-JTtRsgKsy-62IS4FDWDqkJSuo",
     "Excavacion",
