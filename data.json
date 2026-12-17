@@ -1,5 +1,5 @@
 {
- "corte": "15/12/2026",
+ "corte": "16/12/2026",
  "direccion": "Privada El Mirador, Dominio Cumbres, García, NL.",
  "hitos": [
   "Excavaciones para cimentación",
@@ -24,19 +24,44 @@
   "Lote 29": null,
   "Lote 39": {
    "Excavaciones para cimentación": 100,
-   "Cimentación": 90
+   "Cimentación": 70
   },
   "Lote 40": {
    "Excavaciones para cimentación": 100,
    "Cimentación": 50
   },
   "Lote 43": {
-   "Excavaciones para cimentación": 70,
+   "Excavaciones para cimentación": 90,
    "Cimentación": 20
   }
  },
  "fotos": {
   "Lote 39": [
+   [
+    "1DbIqi_315N2f73jMacFQQpSyjrq8bp9H",
+    "Cimbrado y colado de castillos y dalas, ejes LP posterior, G, 5 entre LP y G",
+    "16/12/2026"
+   ],
+   [
+    "1mV60nnLYIu8IMoM1_aPA_j9444qOQJ5H",
+    "Cimbrado y colado de castillos y dalas, ejes LP posterior, G, 5 entre LP y G",
+    "16/12/2026"
+   ],
+   [
+    "1fN3qNpUARq22S78rOahS43LybcL02Jns",
+    "Rellenos bajo firme",
+    "16/12/2026"
+   ],
+   [
+    "10sSJT4zeJxYUlIOG5SLpJ92VqdESi954",
+    "Rellenos bajo firme",
+    "16/12/2026"
+   ],
+   [
+    "1A2x2wuG-ffyD8schriqSTDodMN-NRdL4",
+    "Rellenos bajo firme",
+    "16/12/2026"
+   ],
    [
     "136PGTIhBrEaXdT4JATELeW5FfwAVmcK7",
     "Habilitado y colocación de acero en castillos y dalas, eje LP posterior y eje G",
@@ -490,6 +515,46 @@
   ],
   "Lote 40": [
    [
+    "1wTFNlVI9BVgTlRjh1LYnvnO0ux0PYg2E",
+    "Descimbrado de zapatas y contracimientos",
+    "16/12/2026"
+   ],
+   [
+    "1BcsVQBzWnulxpBikIHD_qjTIpD4UZ44E",
+    "Descimbrado de zapatas y contracimientos",
+    "16/12/2026"
+   ],
+   [
+    "1-ySPwZLNnafwPnlL-y8QSlwZCB4mvnYZ",
+    "Descimbrado de zapatas y contracimientos",
+    "16/12/2026"
+   ],
+   [
+    "1LhZXcoBFSyo6KA6hUUPaFrgciHxCMcaj",
+    "Descimbrado de zapatas y contracimientos",
+    "16/12/2026"
+   ],
+   [
+    "1cXolDhWxniGS0Bj-YBHUAau6OvLcdI75",
+    "Colocación de block para muros de enrase",
+    "16/12/2026"
+   ],
+   [
+    "1tGwI2zoY3LegN64kt2BJuILjSi07brIV",
+    "Colocación de block para muros de enrase",
+    "16/12/2026"
+   ],
+   [
+    "1RpsIJdQFFLblV0f91lDtXz8hKGHQL4cS",
+    "Colocación de block para muros de enrase",
+    "16/12/2026"
+   ],
+   [
+    "15yCTBo0v2pxJvjeKwsvJZ9VRwRaFNJeY",
+    "Colocación de block para muros de enrase",
+    "16/12/2026"
+   ],
+   [
     "1xHoQrQ4NZqarz6m6cM6ay_Eb2HLBxwsl",
     "Descimbrado de elementos (zapatas y contracimientos)",
     "15/12/2026"
@@ -881,6 +946,86 @@
    ]
   ],
   "Lote 43": [
+   [
+    "1lzVsNu_FhuNYpKKOvE4zzlQD-1sR9l4_",
+    "Excavacion",
+    "16/12/2026"
+   ],
+   [
+    "1j49lFnxTYuttxiy_zeQDa0ZzsL4EEaec",
+    "Excavacion",
+    "16/12/2026"
+   ],
+   [
+    "1QovVc37dGtwT11-KgNuP661RwQC3O_Pg",
+    "Excavacion",
+    "16/12/2026"
+   ],
+   [
+    "1jdZbBN1C6bRklAFCqZyT_pv2JWbJzKXj",
+    "Excavacion",
+    "16/12/2026"
+   ],
+   [
+    "1Eio4dWvgVGYDqELdEtGFnx0pjTJWMepo",
+    "Excavacion",
+    "16/12/2026"
+   ],
+   [
+    "1dMmFT16MosaeZ1NeXsNYhlpodQ-5qCJo",
+    "Excavacion",
+    "16/12/2026"
+   ],
+   [
+    "1XS_vAiQKcv5L0HlX9ifS9R4X1HwAguqQ",
+    "Habilitado y colocación de acero",
+    "16/12/2026"
+   ],
+   [
+    "1oTNkRj9JWq_G1T3RVyVYwUbdP4cwCvY7",
+    "Habilitado y colocación de acero",
+    "16/12/2026"
+   ],
+   [
+    "1bkaz_C0J3TG8ZCaNiAD36CcSvjGKHf0U",
+    "Colocación de cimbra",
+    "16/12/2026"
+   ],
+   [
+    "1sFLrMsU6yzNnljIT36xv522K4INM1sYq",
+    "Colocación de cimbra",
+    "16/12/2026"
+   ],
+   [
+    "1bxAxLrDON8RC-Ag3vCwclijKKmo1kTD1",
+    "Colocación de cimbra",
+    "16/12/2026"
+   ],
+   [
+    "1Bo1VH8A8Rfxz8ChVH7OO9RrSDU2n01gl",
+    "Colocación de cimbra",
+    "16/12/2026"
+   ],
+   [
+    "1YnZY4RwC78BtKYOQOJDKtDHaXzo4ZBda",
+    "Colocación de cimbra",
+    "16/12/2026"
+   ],
+   [
+    "1EAHn4T9Ez52Gf58DmhWifC9TZOBj6Eye",
+    "Afine y apisonado de zanja para recibir plantilla",
+    "16/12/2026"
+   ],
+   [
+    "1pU_0S-JHhItMtIOoQh0hQadYlENtfhD9",
+    "Afine y apisonado de zanja para recibir plantilla",
+    "16/12/2026"
+   ],
+   [
+    "1M_cSQvbdwruvwqaHsNqbLvk1iVCAMe3E",
+    "Afine y apisonado de zanja para recibir plantilla",
+    "16/12/2026"
+   ],
    [
     "1EcDKn8DGI7c6-JcSdGC9sMtlkvWmGbLO",
     "Excavación",
