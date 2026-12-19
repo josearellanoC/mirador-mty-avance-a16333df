@@ -1,5 +1,5 @@
 {
- "corte": "17/12/2026",
+ "corte": "18/12/2026",
  "direccion": "Privada El Mirador, Dominio Cumbres, García, NL.",
  "hitos": [
   "Excavaciones para cimentación",
@@ -24,19 +24,49 @@
   "Lote 29": null,
   "Lote 39": {
    "Excavaciones para cimentación": 100,
-   "Cimentación": 70
+   "Cimentación": 80
   },
   "Lote 40": {
    "Excavaciones para cimentación": 100,
    "Cimentación": 50
   },
   "Lote 43": {
-   "Excavaciones para cimentación": 90,
-   "Cimentación": 20
+   "Excavaciones para cimentación": 100,
+   "Cimentación": 30
   }
  },
  "fotos": {
   "Lote 39": [
+   [
+    "1YIzNnzR-61OrZaBhlXG6aUhh6Rnk8Y7x",
+    "Colado de castillos y dalas",
+    "18/12/2026"
+   ],
+   [
+    "1tC61qxxHp03Y-EMFPtaqibvYJzkH2fwV",
+    "Colado de castillos y dalas",
+    "18/12/2026"
+   ],
+   [
+    "18pYubercbRV0eBfgVO2Z4pwM_A8nbrWO",
+    "Colado de castillos y dalas",
+    "18/12/2026"
+   ],
+   [
+    "1dphKsWiu5sMlrAsG77COp-D70PenbFrb",
+    "Colado de castillos y dalas",
+    "18/12/2026"
+   ],
+   [
+    "1kKRmlRSL3NlIvw374bW83LzmWr31E7gb",
+    "Colado de castillos y dalas",
+    "18/12/2026"
+   ],
+   [
+    "1UTBFCse1nh4OQ43l6zI-REphiOKor7bk",
+    "Colado de castillos y dalas",
+    "18/12/2026"
+   ],
    [
     "1w1aXqJH6Ag_iSetcpsjoxozv_AkQ4EM3",
     "Colocación de block para muros de enrase y colado de celdas",
@@ -560,6 +590,31 @@
   ],
   "Lote 40": [
    [
+    "1Bfpczyv53uSnvrmxbgks4uGlJTe90fBs",
+    "Colocación de block en muros de enrase",
+    "18/12/2026"
+   ],
+   [
+    "1lx_fbQotA9gpdWivYXZQm7HXE7oOfEPN",
+    "Colocación de block en muros de enrase",
+    "18/12/2026"
+   ],
+   [
+    "17s_JQAd5zhjjBboJd2eUswSdNCnvoYNt",
+    "Colocación de block en muros de enrase",
+    "18/12/2026"
+   ],
+   [
+    "1hjDS4bIzdEt6I48Swx7WCEigA3WCCWNf",
+    "Colocación de block en muros de enrase",
+    "18/12/2026"
+   ],
+   [
+    "1WSszhNGCiiPaWNQuRuwHS92gl7uyI04q",
+    "Colocación de block en muros de enrase",
+    "18/12/2026"
+   ],
+   [
     "1JF3pBhvtlRaE5JK8Id-6fBZReYDCt0Ey",
     "Colocación de block para muros de enrase",
     "17/12/2026"
@@ -1001,6 +1056,41 @@
    ]
   ],
   "Lote 43": [
+   [
+    "1oc5mDtsorN_4LmGkKmvqSyHF39OXHXKI",
+    "Terminación de plantilla",
+    "18/12/2026"
+   ],
+   [
+    "1Ua4Ia66bcQEtd8HJeC2RdJOUqAuhzGDB",
+    "Terminación de plantilla",
+    "18/12/2026"
+   ],
+   [
+    "1RB62ELGTPi_e0XOAmHXmTGycKpTFVyyO",
+    "Terminación de plantilla",
+    "18/12/2026"
+   ],
+   [
+    "1Y7zpffLpFNBXtfBIAcOHCXNEAcuq5RgI",
+    "Colocación de acero",
+    "18/12/2026"
+   ],
+   [
+    "1YGJ7mjFyPiKz8rIEQu0ul-f2HwWf5JXf",
+    "Colocación de acero",
+    "18/12/2026"
+   ],
+   [
+    "1E3R8uNFww-O8A-JxHfLpBUmKYttj99G0",
+    "Colocación de cimbra",
+    "18/12/2026"
+   ],
+   [
+    "1hFsltE1igYIrkZU_ma2I7Pt4NVDMgfM2",
+    "Colocación de cimbra",
+    "18/12/2026"
+   ],
    [
     "16isOsEE8iekE5caa9jl0hO3rsUL-LROz",
     "Excavación de cepas para cimentación",
