@@ -1,5 +1,5 @@
 {
- "corte": "18/12/2026",
+ "corte": "19/12/2026",
  "direccion": "Privada El Mirador, Dominio Cumbres, García, NL.",
  "hitos": [
   "Excavaciones para cimentación",
@@ -24,7 +24,7 @@
   "Lote 29": null,
   "Lote 39": {
    "Excavaciones para cimentación": 100,
-   "Cimentación": 80
+   "Cimentación": 70
   },
   "Lote 40": {
    "Excavaciones para cimentación": 100,
@@ -32,11 +32,46 @@
   },
   "Lote 43": {
    "Excavaciones para cimentación": 100,
-   "Cimentación": 30
+   "Cimentación": 40
   }
  },
  "fotos": {
   "Lote 39": [
+   [
+    "1jpysal4SXzHflhLW-OGxutOcA67n8Js3",
+    "Colado de castillos y dalas",
+    "19/12/2026"
+   ],
+   [
+    "1iRRSH4Y0clJVGoNRYRqq7r65V6W8GPeF",
+    "Colado de castillos y dalas",
+    "19/12/2026"
+   ],
+   [
+    "126vJreR3bTJoduNZnVowjX7v5qakup2y",
+    "Colado de castillos y dalas",
+    "19/12/2026"
+   ],
+   [
+    "12zNsecxKL882wRWttT2wA0CEEiAM48dp",
+    "Colado de castillos y dalas",
+    "19/12/2026"
+   ],
+   [
+    "17KVrMNgphVOYdnRV5-YTLZbnWiLVMhyr",
+    "Colado de castillos y dalas",
+    "19/12/2026"
+   ],
+   [
+    "1GVR230X1qZNJ6gY91x5ktHjDhvSR9F6F",
+    "Colado de castillos y dalas",
+    "19/12/2026"
+   ],
+   [
+    "1N4Y98-S8XGI4hcKLai31vyumS0qKdI6V",
+    "Colado de castillos y dalas",
+    "19/12/2026"
+   ],
    [
     "1YIzNnzR-61OrZaBhlXG6aUhh6Rnk8Y7x",
     "Colado de castillos y dalas",
@@ -590,6 +625,26 @@
   ],
   "Lote 40": [
    [
+    "1OjYVw4ve8uWvPkPXrBVZJ7oAQOvj3766",
+    "Colocación de block en muro de enrase",
+    "19/12/2026"
+   ],
+   [
+    "1svYM7Gu-m_rmtS7yFXmxASput7kmWLX-",
+    "Colocación de block en muro de enrase",
+    "19/12/2026"
+   ],
+   [
+    "1HWErKyB3FnLW09kykQqMHyBizus1C-0d",
+    "Colocación de block en muro de enrase",
+    "19/12/2026"
+   ],
+   [
+    "17z9XnODtkECzipdRNmGesa1wt-lpFw92",
+    "Colocación de block en muro de enrase",
+    "19/12/2026"
+   ],
+   [
     "1Bfpczyv53uSnvrmxbgks4uGlJTe90fBs",
     "Colocación de block en muros de enrase",
     "18/12/2026"
@@ -1056,6 +1111,56 @@
    ]
   ],
   "Lote 43": [
+   [
+    "1utZQUpKMSfPIZYe2af-jpgcXWBAS9Zj4",
+    "Colocación de acero para zapatas y contracimientos",
+    "19/12/2026"
+   ],
+   [
+    "13paT6WslW5ZpNIuM0Bm6gTdwfrbg6ni5",
+    "Colocación de acero para zapatas y contracimientos",
+    "19/12/2026"
+   ],
+   [
+    "1F6PGS_x6EAxG_t_2bhQtXQpACEjyWanp",
+    "Colocación de acero para zapatas y contracimientos",
+    "19/12/2026"
+   ],
+   [
+    "1MSih-0PE4qVrxpzM9z8dqAN4_bV2LUq6",
+    "Colocación de acero para zapatas y contracimientos",
+    "19/12/2026"
+   ],
+   [
+    "1Dw9v36QsaLtMhn-vfN255Jo6BdI9VKGA",
+    "Colocación de acero para zapatas y contracimientos",
+    "19/12/2026"
+   ],
+   [
+    "1IXrx8Vxpg3xqFJJtABCHqW6YVDD6m4E_",
+    "Colocación de cimbra",
+    "19/12/2026"
+   ],
+   [
+    "1fR-XKCdFWjx3YHGgU_3_MMLcapfCKFiz",
+    "Colocación de cimbra",
+    "19/12/2026"
+   ],
+   [
+    "1KziP2u7mSRvreBlTiNRSd6VgOa-G5r2x",
+    "Colocación de cimbra",
+    "19/12/2026"
+   ],
+   [
+    "1hpJcdzaFXNgTbyrpy44tIZVS1dR4RWcW",
+    "Colocación de cimbra",
+    "19/12/2026"
+   ],
+   [
+    "1lAStm6TvFpOUBL1xcxignATjVVkgYVjT",
+    "Colocación de cimbra",
+    "19/12/2026"
+   ],
    [
     "1oc5mDtsorN_4LmGkKmvqSyHF39OXHXKI",
     "Terminación de plantilla",
