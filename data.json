@@ -24,7 +24,7 @@
   "Lote 29": null,
   "Lote 39": {
    "Excavaciones para cimentación": 100,
-   "Cimentación": 70
+   "Cimentación": 80
   },
   "Lote 40": {
    "Excavaciones para cimentación": 100,
@@ -37,6 +37,31 @@
  },
  "fotos": {
   "Lote 39": [
+   [
+    "1sX2C4vwgbgyk7NyS793nUm1CHxHfklHB",
+    "Retiro de cimbra de cerramiento y castillos",
+    "21/12/2026"
+   ],
+   [
+    "1vScpSBcZNex3J1aHmKBuNANJ4sV1g0xA",
+    "Colocación de block de enrase para llegar a nivel de cerramiento",
+    "21/12/2026"
+   ],
+   [
+    "1moz9NQvoBtCxUeLS2p5Wiwuo3huZbiEz",
+    "Colocación de block de enrase para llegar a nivel de cerramiento",
+    "21/12/2026"
+   ],
+   [
+    "1RgTqCkMfJS6V0ip8b6g5AIonS2buJkaQ",
+    "Colocación de block de enrase para llegar a nivel de cerramiento",
+    "21/12/2026"
+   ],
+   [
+    "1hxzFh6Y-osR3QJO5jUv-nRgo0orcN8Yw",
+    "Colocación de block de enrase para llegar a nivel de cerramiento",
+    "21/12/2026"
+   ],
    [
     "1jpysal4SXzHflhLW-OGxutOcA67n8Js3",
     "Colado de castillos y dalas",
@@ -624,6 +649,21 @@
    ]
   ],
   "Lote 40": [
+   [
+    "14WZyzuWudxUCdhMZSFbbC2igtCRHXtGr",
+    "Colocación de block para muros de enrase",
+    "21/12/2026"
+   ],
+   [
+    "1M8ADDa5JWL9qjrxkLxySyk7InXoSOUCy",
+    "Colocación de block para muros de enrase",
+    "21/12/2026"
+   ],
+   [
+    "1kVFzWYvGatXA5J3JZ7gZQSGfBe6yELi4",
+    "Colocación de block para muros de enrase",
+    "21/12/2026"
+   ],
    [
     "1OjYVw4ve8uWvPkPXrBVZJ7oAQOvj3766",
     "Colocación de block en muro de enrase",
