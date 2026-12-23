@@ -1,5 +1,5 @@
 {
- "corte": "21/12/2026",
+ "corte": "22/12/2026",
  "direccion": "Privada El Mirador, Dominio Cumbres, García, NL.",
  "hitos": [
   "Excavaciones para cimentación",
@@ -21,7 +21,9 @@
   "Exteriores"
  ],
  "avance": {
-  "Lote 29": null,
+  "Lote 29": {
+   "Excavaciones para cimentación": 10
+  },
   "Lote 39": {
    "Excavaciones para cimentación": 100,
    "Cimentación": 80
@@ -36,7 +38,134 @@
   }
  },
  "fotos": {
+  "Lote 29": [
+   [
+    "1WN4igkn9-h1fjQFcaBeUZu0U_TWhp8RO",
+    "Trazo",
+    "22/12/2026"
+   ],
+   [
+    "1nV_lLnMISWFGhP3gxRkR5SEqFADo6Nq2",
+    "Trazo",
+    "22/12/2026"
+   ],
+   [
+    "10TdbCQjJLO2rj8iCZQ8NyvbcD6reInyd",
+    "Trazo",
+    "22/12/2026"
+   ],
+   [
+    "1fxXei5yVVUE0emkGTfk_u-pPi3F5gxOY",
+    "Trazo",
+    "22/12/2026"
+   ],
+   [
+    "1sKqVkBDHjofiBonXMno1hIrzrk79YHuM",
+    "Trazo",
+    "22/12/2026"
+   ],
+   [
+    "170JWlNYAoXFw0ajqNFWXR1RA_tVgxJqg",
+    "Desmalezado de predio",
+    "22/12/2026"
+   ],
+   [
+    "179mVFbjDV7dwQUubdv-5_qeq_546mkm4",
+    "Desmalezado de predio",
+    "22/12/2026"
+   ],
+   [
+    "1agL-M23yR1SlnTKOXAcaLjmnXvDoHeUl",
+    "Desmalezado de predio",
+    "22/12/2026"
+   ],
+   [
+    "1ajJ2bjIJnDzNaEZmGeYmfG2G-M86lYP1",
+    "Desmalezado de predio",
+    "22/12/2026"
+   ],
+   [
+    "1fhyQsGmV2Vsj0YC--Jr9i3GduqkcOsom",
+    "Desmalezado de predio",
+    "22/12/2026"
+   ],
+   [
+    "10ATkR1A8hOL0GuNlSTZOD16-Rw-kokxa",
+    "Excavacion con maquina",
+    "22/12/2026"
+   ],
+   [
+    "18YEUJmACZFawq-YRc6RVuWKe56EY17cV",
+    "Excavacion con maquina",
+    "22/12/2026"
+   ],
+   [
+    "1JWs7WXOab6ddeAHqRvmUYWto-cFaxy92",
+    "Excavacion con maquina",
+    "22/12/2026"
+   ],
+   [
+    "1-ZBfZKgXcccn4SEEZix_B_slsoyU-zd_",
+    "Excavacion con maquina",
+    "22/12/2026"
+   ],
+   [
+    "1anZ3RWENz1C4htTL42Moa0OhUAkNcztT",
+    "Excavacion con maquina",
+    "22/12/2026"
+   ],
+   [
+    "1dVncQwMCaevho4KWud_XqUPvoeDysj6J",
+    "Excavacion con maquina",
+    "22/12/2026"
+   ],
+   [
+    "1rYfdycXIgfyxLY7YEOpL6QD1Ulzlp0H3",
+    "Excavacion con maquina",
+    "22/12/2026"
+   ],
+   [
+    "1OplJUEKo-Z8QRNBlBtsGMtwGCm5oT4Wv",
+    "Excavacion con maquina",
+    "22/12/2026"
+   ]
+  ],
   "Lote 39": [
+   [
+    "1RCQPh6MBGDJdL6MsxjT1r9if8we49bTT",
+    "Colocación de block en muro de enrase",
+    "22/12/2026"
+   ],
+   [
+    "1_P6HEu05ExoHTxuUhrt5lY5SeGMLmF_a",
+    "Colocación de block en muro de enrase",
+    "22/12/2026"
+   ],
+   [
+    "1nud9UdY4nucvEkd-BCwX6oqcuSFuz4wR",
+    "Colocación de block en muro de enrase",
+    "22/12/2026"
+   ],
+   [
+    "1i10yXitbZUC2x8s09qBioJlfYhARm73f",
+    "Cimbardo de castillos",
+    "22/12/2026"
+   ],
+   [
+    "1hYoqNGS5w4cLjiSPG3d2fhagMw2y3-Xr",
+    "Cimbardo de castillos",
+    "22/12/2026"
+   ],
+   [
+    "1rcH8MEI4Dq2w6PMq1ATWeGNo2367ZmF5",
+    "Cimbardo de castillos",
+    "22/12/2026"
+   ],
+   [
+    "1SDqFLWnCZCBMLjP_K_e31jn0LjbBoY1O",
+    "Cimbardo de castillos",
+    "22/12/2026"
+   ],
    [
     "1sX2C4vwgbgyk7NyS793nUm1CHxHfklHB",
     "Retiro de cimbra de cerramiento y castillos",
