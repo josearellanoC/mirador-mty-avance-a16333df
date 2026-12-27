@@ -1,5 +1,5 @@
 {
- "corte": "24/12/2026",
+ "corte": "26/12/2026",
  "direccion": "Privada El Mirador, Dominio Cumbres, García, NL.",
  "hitos": [
   "Excavaciones para cimentación",
@@ -26,7 +26,7 @@
   },
   "Lote 39": {
    "Excavaciones para cimentación": 100,
-   "Cimentación": 80
+   "Cimentación": 90
   },
   "Lote 40": {
    "Excavaciones para cimentación": 100,
@@ -186,6 +186,41 @@
    ]
   ],
   "Lote 39": [
+   [
+    "1qT-sosP47lc_TtgIxMQMDgHL1Vd6q9b0",
+    "Colados de cerramiento bajo nivel de firme y colado de castillos hasta nivel de cerramiento",
+    "26/12/2026"
+   ],
+   [
+    "1lUTBEtC9Z9g7L325CauE8eUUNFTEdMMq",
+    "Colados de cerramiento bajo nivel de firme y colado de castillos hasta nivel de cerramiento",
+    "26/12/2026"
+   ],
+   [
+    "1Mi-ckwvBRcneY2fkLwtYkdTYNwvuUxK9",
+    "Colados de cerramiento bajo nivel de firme y colado de castillos hasta nivel de cerramiento",
+    "26/12/2026"
+   ],
+   [
+    "12ZW5kBjfl64XEARokjVpR4iiy8w_lntd",
+    "Colados de cerramiento bajo nivel de firme y colado de castillos hasta nivel de cerramiento",
+    "26/12/2026"
+   ],
+   [
+    "1irh852NOeIpG77RkJrTSTWpQ_4PhUO0k",
+    "Colados de cerramiento bajo nivel de firme y colado de castillos hasta nivel de cerramiento",
+    "26/12/2026"
+   ],
+   [
+    "1FkWaqiIqdvmgvIu_DCRsRC6lLw9gHs60",
+    "Colados de cerramiento bajo nivel de firme y colado de castillos hasta nivel de cerramiento",
+    "26/12/2026"
+   ],
+   [
+    "1FjCkDa9z1KTBrUYgVQ5DZWewzcPvwBjr",
+    "Colados de cerramiento bajo nivel de firme y colado de castillos hasta nivel de cerramiento",
+    "26/12/2026"
+   ],
    [
     "1TbnpVcixjHpJnpFbCaxjr9mvUKXs6t-D",
     "Colado de castillos y cerramientos bajo nivel de firme",
