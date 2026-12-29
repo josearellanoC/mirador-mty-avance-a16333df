@@ -30,7 +30,7 @@
   },
   "Lote 40": {
    "Excavaciones para cimentación": 100,
-   "Cimentación": 50
+   "Cimentación": 60
   },
   "Lote 43": {
    "Excavaciones para cimentación": 100,
@@ -963,6 +963,51 @@
    ]
   ],
   "Lote 40": [
+   [
+    "1PKMM8ss4HIh1PEINNSHWV01rxQwkAKUR",
+    "Desplante de block para muro de enrase y colocación de block en muro de enrase",
+    "28/12/2026"
+   ],
+   [
+    "18d4-Kk-cdhK52Ot99McnKteboR9Cr2q5",
+    "Desplante de block para muro de enrase y colocación de block en muro de enrase",
+    "28/12/2026"
+   ],
+   [
+    "1egjHixOWHOa5ckfn8F5vfmb2sr-AkBOk",
+    "Desplante de block para muro de enrase y colocación de block en muro de enrase",
+    "28/12/2026"
+   ],
+   [
+    "18gEq07LfIiqATxIQEqXR0cgoindTuZLa",
+    "Desplante de block para muro de enrase y colocación de block en muro de enrase",
+    "28/12/2026"
+   ],
+   [
+    "1JrquNEalCjxWyAJPm4TGqiRZa9K-TCnD",
+    "Colado de celdas",
+    "28/12/2026"
+   ],
+   [
+    "1712BzgIl44RDxGfHogvC9_VmyLyNt-ix",
+    "Colado de celdas",
+    "28/12/2026"
+   ],
+   [
+    "1qX6s7FCxpccK6Sb_-jbMQns4YOHCH31U",
+    "Colocación de cimbra y acero en cerramiento y castillos hasta nivel intermedio",
+    "28/12/2026"
+   ],
+   [
+    "1ORHT2wBSR7KemQbIgnwnWL7-z_EVwvwT",
+    "Colocación de cimbra y acero en cerramiento y castillos hasta nivel intermedio",
+    "28/12/2026"
+   ],
+   [
+    "1XOagGFknfQcAfR2BQKRJGTn7xzBYOdfG",
+    "Colocación de cimbra y acero en cerramiento y castillos hasta nivel intermedio",
+    "28/12/2026"
+   ],
    [
     "13iZSdEx4WRzhvAwj4sjre2mUkstdG6B5",
     "Colado de celdas de block en muros de enrase",
